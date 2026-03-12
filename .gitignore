@@ -1,0 +1,26 @@
+# Rust / Cargo
+target/
+**/target/
+Cargo.lock
+
+# Node / TypeScript
+node_modules/
+**/node_modules/
+dist/
+*.log
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+
+# Env / secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Misc
+coverage/
+*.iml
+
